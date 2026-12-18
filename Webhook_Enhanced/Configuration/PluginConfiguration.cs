@@ -1,4 +1,5 @@
 ﻿using System;
+using MediaBrowser.Model.Plugins;
 using Webhook_Enhanced.Destinations.Discord;
 using Webhook_Enhanced.Destinations.Generic;
 using Webhook_Enhanced.Destinations.GenericForm;
@@ -8,7 +9,6 @@ using Webhook_Enhanced.Destinations.Pushbullet;
 using Webhook_Enhanced.Destinations.Pushover;
 using Webhook_Enhanced.Destinations.Slack;
 using Webhook_Enhanced.Destinations.Smtp;
-using MediaBrowser.Model.Plugins;
 
 namespace Webhook_Enhanced.Configuration;
 

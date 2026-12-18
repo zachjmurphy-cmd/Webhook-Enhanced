@@ -1,5 +1,16 @@
 ﻿using Jellyfin.Data.Events.System;
 using Jellyfin.Data.Events.Users;
+using MediaBrowser.Common.Updates;
+using MediaBrowser.Controller;
+using MediaBrowser.Controller.Events;
+using MediaBrowser.Controller.Events.Authentication;
+using MediaBrowser.Controller.Events.Session;
+using MediaBrowser.Controller.Events.Updates;
+using MediaBrowser.Controller.Library;
+using MediaBrowser.Controller.Plugins;
+using MediaBrowser.Controller.Subtitles;
+using MediaBrowser.Model.Tasks;
+using Microsoft.Extensions.DependencyInjection;
 using Webhook_Enhanced.Destinations;
 using Webhook_Enhanced.Destinations.Discord;
 using Webhook_Enhanced.Destinations.Generic;
@@ -15,17 +26,6 @@ using Webhook_Enhanced.Notifiers;
 using Webhook_Enhanced.Notifiers.ItemAddedNotifier;
 using Webhook_Enhanced.Notifiers.ItemDeletedNotifier;
 using Webhook_Enhanced.Notifiers.UserDataSavedNotifier;
-using MediaBrowser.Common.Updates;
-using MediaBrowser.Controller;
-using MediaBrowser.Controller.Events;
-using MediaBrowser.Controller.Events.Authentication;
-using MediaBrowser.Controller.Events.Session;
-using MediaBrowser.Controller.Events.Updates;
-using MediaBrowser.Controller.Library;
-using MediaBrowser.Controller.Plugins;
-using MediaBrowser.Controller.Subtitles;
-using MediaBrowser.Model.Tasks;
-using Microsoft.Extensions.DependencyInjection;
 
 namespace Webhook_Enhanced;
 

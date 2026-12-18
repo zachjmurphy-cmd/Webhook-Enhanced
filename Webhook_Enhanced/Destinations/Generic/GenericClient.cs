@@ -4,10 +4,10 @@ using System.Net.Http;
 using System.Net.Mime;
 using System.Text;
 using System.Threading.Tasks;
-using Webhook_Enhanced.Extensions;
 using MediaBrowser.Common.Net;
 using Microsoft.Extensions.Logging;
 using Microsoft.Net.Http.Headers;
+using Webhook_Enhanced.Extensions;
 
 namespace Webhook_Enhanced.Destinations.Generic;
 

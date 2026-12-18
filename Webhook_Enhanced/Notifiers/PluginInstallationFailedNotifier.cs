@@ -1,9 +1,9 @@
 ﻿using System.Threading.Tasks;
-using Webhook_Enhanced.Destinations;
-using Webhook_Enhanced.Helpers;
 using MediaBrowser.Common.Updates;
 using MediaBrowser.Controller;
 using MediaBrowser.Controller.Events;
+using Webhook_Enhanced.Destinations;
+using Webhook_Enhanced.Helpers;
 
 namespace Webhook_Enhanced.Notifiers;
 

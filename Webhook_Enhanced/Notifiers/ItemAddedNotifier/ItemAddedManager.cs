@@ -1,14 +1,14 @@
 ﻿using System;
 using System.Collections.Concurrent;
 using System.Threading.Tasks;
-using Webhook_Enhanced.Destinations;
-using Webhook_Enhanced.Helpers;
-using Webhook_Enhanced.Models;
 using MediaBrowser.Controller;
 using MediaBrowser.Controller.Entities;
 using MediaBrowser.Controller.Library;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Logging;
+using Webhook_Enhanced.Destinations;
+using Webhook_Enhanced.Helpers;
+using Webhook_Enhanced.Models;
 
 namespace Webhook_Enhanced.Notifiers.ItemAddedNotifier;
 

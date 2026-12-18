@@ -3,9 +3,9 @@ using System.Net.Http;
 using System.Net.Mime;
 using System.Text;
 using System.Threading.Tasks;
-using Webhook_Enhanced.Extensions;
 using MediaBrowser.Common.Net;
 using Microsoft.Extensions.Logging;
+using Webhook_Enhanced.Extensions;
 
 namespace Webhook_Enhanced.Destinations.Pushbullet;
 

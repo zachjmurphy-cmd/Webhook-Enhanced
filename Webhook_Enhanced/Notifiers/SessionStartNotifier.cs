@@ -2,11 +2,11 @@ using System;
 using System.Collections.Concurrent;
 using System.Linq;
 using System.Threading.Tasks;
-using Webhook_Enhanced.Destinations;
-using Webhook_Enhanced.Helpers;
 using MediaBrowser.Controller;
 using MediaBrowser.Controller.Events;
 using MediaBrowser.Controller.Events.Session;
+using Webhook_Enhanced.Destinations;
+using Webhook_Enhanced.Helpers;
 
 namespace Webhook_Enhanced.Notifiers;
 

@@ -2,7 +2,6 @@
 using System.Collections.Generic;
 using System.Globalization;
 using Jellyfin.Database.Implementations.Entities;
-using Webhook_Enhanced.Destinations;
 using MediaBrowser.Controller;
 using MediaBrowser.Controller.Entities;
 using MediaBrowser.Controller.Entities.Audio;
@@ -12,6 +11,7 @@ using MediaBrowser.Controller.Session;
 using MediaBrowser.Model.Dto;
 using MediaBrowser.Model.Entities;
 using MediaBrowser.Model.Updates;
+using Webhook_Enhanced.Destinations;
 
 namespace Webhook_Enhanced.Helpers;
 

@@ -1,7 +1,7 @@
 ﻿using System;
 using HandlebarsDotNet;
-using Webhook_Enhanced.Helpers;
 using MQTTnet.Protocol;
+using Webhook_Enhanced.Helpers;
 
 namespace Webhook_Enhanced.Destinations.Mqtt;
 

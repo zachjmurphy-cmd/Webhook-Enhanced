@@ -1,9 +1,9 @@
 ﻿using System.Threading.Tasks;
 using Jellyfin.Data.Events.Users;
-using Webhook_Enhanced.Destinations;
-using Webhook_Enhanced.Helpers;
 using MediaBrowser.Controller;
 using MediaBrowser.Controller.Events;
+using Webhook_Enhanced.Destinations;
+using Webhook_Enhanced.Helpers;
 
 namespace Webhook_Enhanced.Notifiers;
 

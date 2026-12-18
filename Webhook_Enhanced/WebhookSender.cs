@@ -2,6 +2,11 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
+using MediaBrowser.Controller.Entities;
+using MediaBrowser.Controller.Entities.Audio;
+using MediaBrowser.Controller.Entities.Movies;
+using MediaBrowser.Controller.Entities.TV;
+using Microsoft.Extensions.Logging;
 using Webhook_Enhanced.Configuration;
 using Webhook_Enhanced.Destinations;
 using Webhook_Enhanced.Destinations.Discord;
@@ -13,11 +18,6 @@ using Webhook_Enhanced.Destinations.Pushbullet;
 using Webhook_Enhanced.Destinations.Pushover;
 using Webhook_Enhanced.Destinations.Slack;
 using Webhook_Enhanced.Destinations.Smtp;
-using MediaBrowser.Controller.Entities;
-using MediaBrowser.Controller.Entities.Audio;
-using MediaBrowser.Controller.Entities.Movies;
-using MediaBrowser.Controller.Entities.TV;
-using Microsoft.Extensions.Logging;
 
 namespace Webhook_Enhanced;
 

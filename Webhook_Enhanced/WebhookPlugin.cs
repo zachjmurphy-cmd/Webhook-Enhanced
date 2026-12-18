@@ -1,10 +1,10 @@
 ﻿using System;
 using System.Collections.Generic;
-using Webhook_Enhanced.Configuration;
 using MediaBrowser.Common.Configuration;
 using MediaBrowser.Common.Plugins;
 using MediaBrowser.Model.Plugins;
 using MediaBrowser.Model.Serialization;
+using Webhook_Enhanced.Configuration;
 
 namespace Webhook_Enhanced;
 

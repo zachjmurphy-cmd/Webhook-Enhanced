@@ -1,9 +1,9 @@
 ﻿using System.Threading;
 using System.Threading.Tasks;
-using Webhook_Enhanced.Configuration;
-using Webhook_Enhanced.Destinations.Mqtt;
 using MediaBrowser.Model.Plugins;
 using Microsoft.Extensions.Hosting;
+using Webhook_Enhanced.Configuration;
+using Webhook_Enhanced.Destinations.Mqtt;
 
 namespace Webhook_Enhanced;
 
