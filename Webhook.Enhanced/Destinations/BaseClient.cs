@@ -3,9 +3,9 @@ using System.Collections.Generic;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Webhook.Enhanced.Extensions;
 using MediaBrowser.Common.Net;
 using Microsoft.Extensions.Logging;
+using Webhook.Enhanced.Extensions;
 
 namespace Webhook.Enhanced.Destinations;
 
