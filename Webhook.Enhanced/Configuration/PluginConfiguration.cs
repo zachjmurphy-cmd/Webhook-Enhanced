@@ -1,6 +1,7 @@
 ﻿using System;
 using MediaBrowser.Model.Plugins;
 using Webhook.Enhanced.Destinations.Discord;
+using Webhook.Enhanced.Destinations.Fluxer;
 using Webhook.Enhanced.Destinations.Generic;
 using Webhook.Enhanced.Destinations.GenericForm;
 using Webhook.Enhanced.Destinations.Gotify;
@@ -26,6 +27,7 @@ public class PluginConfiguration : BasePluginConfiguration
         ItemNotificationDelay = 5;
         ServerUrl = string.Empty;
         DiscordOptions = Array.Empty<DiscordOption>();
+        FluxerOptions = Array.Empty<FluxerOption>();
         GenericOptions = Array.Empty<GenericOption>();
         GenericFormOptions = Array.Empty<GenericFormOption>();
         GotifyOptions = Array.Empty<GotifyOption>();
@@ -51,6 +53,11 @@ public class PluginConfiguration : BasePluginConfiguration
     /// Gets or sets the discord options.
     /// </summary>
     public DiscordOption[] DiscordOptions { get; set; }
+
+    /// <summary>
+    /// Gets or sets the fluxer options.
+    /// </summary>
+    public FluxerOption[] FluxerOptions { get; set; }
 
     /// <summary>
     /// Gets or sets the generic options.

@@ -19,7 +19,5 @@ artifacts:
   - "MQTTnet.dll"
   - "MQTTnet.Extensions.ManagedClient.dll"
 changelog: |-
+  - Implemented new webhook notification system with support for multiple platforms and services.
   - Add Live TV (IPTV) playback notifications (EnableLiveTv, IsLiveTv template flag)
-  - Unstable: Update to latest Jellyfin preview packages (#387) @crobibero, @jellyfin-bot
-  - Construct SMTP addresses by parsing (#324) @andrasmaroy
-  - Fix color formatting in Discord template (#390) @espdesign

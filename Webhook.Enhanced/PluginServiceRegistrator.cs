@@ -13,6 +13,7 @@ using MediaBrowser.Model.Tasks;
 using Microsoft.Extensions.DependencyInjection;
 using Webhook.Enhanced.Destinations;
 using Webhook.Enhanced.Destinations.Discord;
+using Webhook.Enhanced.Destinations.Fluxer;
 using Webhook.Enhanced.Destinations.Generic;
 using Webhook.Enhanced.Destinations.GenericForm;
 using Webhook.Enhanced.Destinations.Gotify;
@@ -40,6 +41,7 @@ public class PluginServiceRegistrator : IPluginServiceRegistrator
         HandlebarsFunctionHelpers.RegisterHelpers();
 
         serviceCollection.AddScoped<IWebhookClient<DiscordOption>, DiscordClient>();
+        serviceCollection.AddScoped<IWebhookClient<FluxerOption>, FluxerClient>();
         serviceCollection.AddScoped<IWebhookClient<GenericOption>, GenericClient>();
         serviceCollection.AddScoped<IWebhookClient<GenericFormOption>, GenericFormClient>();
         serviceCollection.AddScoped<IWebhookClient<GotifyOption>, GotifyClient>();
