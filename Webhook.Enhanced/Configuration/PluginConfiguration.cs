@@ -9,6 +9,7 @@ using Webhook.Enhanced.Destinations.Pushbullet;
 using Webhook.Enhanced.Destinations.Pushover;
 using Webhook.Enhanced.Destinations.Slack;
 using Webhook.Enhanced.Destinations.Smtp;
+using Webhook.Enhanced.Tester;
 
 namespace Webhook.Enhanced.Configuration;
 
@@ -32,6 +33,7 @@ public class PluginConfiguration : BasePluginConfiguration
         SlackOptions = Array.Empty<SlackOption>();
         SmtpOptions = Array.Empty<SmtpOption>();
         MqttOptions = Array.Empty<MqttOption>();
+        TestOptions = Array.Empty<TestOption>();
     }
 
     /// <summary>
@@ -83,4 +85,9 @@ public class PluginConfiguration : BasePluginConfiguration
     /// Gets or sets the mqtt options.
     /// </summary>
     public MqttOption[] MqttOptions { get; set; }
+
+    /// <summary>
+    /// Gets or sets the test options.
+    /// </summary>
+    public TestOption[] TestOptions { get; set; }
 }
