@@ -11,7 +11,7 @@ description: >
 
 category: "Administration"
 artifacts:
-  - "Webhook_Enhanced.dll"
+  - "Webhook.Enhanced.dll"
   - "Handlebars.dll"
   - "MailKit.dll"
   - "MimeKit.dll"

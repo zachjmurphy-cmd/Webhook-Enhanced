@@ -5,7 +5,7 @@
 
 ## Debugging:
 #### My webhook isn't working!
-Change your `logging.json` file to output `debug` logs for `Webhook_Enhanced`. Make sure to add a comma to the end of `"System": "Warning"`
+Change your `logging.json` file to output `debug` logs for `Webhook.Enhanced`. Make sure to add a comma to the end of `"System": "Warning"`
 ```diff
 {
     "Serilog": {
@@ -14,7 +14,7 @@ Change your `logging.json` file to output `debug` logs for `Webhook_Enhanced`. M
             "Override": {
                 "Microsoft": "Warning",
                 "System": "Warning",
-+               "Webhook_Enhanced": "Debug"
++               "Webhook.Enhanced": "Debug"
             }
         }
 
@@ -24,7 +24,7 @@ Change your `logging.json` file to output `debug` logs for `Webhook_Enhanced`. M
 ## Documentation:
 Use [Handlebars](https://handlebarsjs.com/guide/) templating engine to format notifications however you wish.
 
-See [Templates](Webhook_Enhanced/Templates) for sample templates.
+See [Templates](Webhook.Enhanced/Templates) for sample templates.
 
 #### Helpers:
 
@@ -51,7 +51,7 @@ See [Templates](Webhook_Enhanced/Templates) for sample templates.
     - ServerUrl
         - Server url
     - NotificationType
-        - The [NotificationType](Webhook_Enhanced/Destinations/NotificationType.cs)
+        - The [NotificationType](Webhook.Enhanced/Destinations/NotificationType.cs)
 
 - Every Notifier: User
     - NotificationUsername
