@@ -1,24 +1,11 @@
-<h1 align="center">Jellyfin Webhook Plugin</h1>
-<h3 align="center">Part of the <a href="https://jellyfin.org">Jellyfin Project</a></h3>
-
-<p align="center">
-<img alt="Plugin Banner" src="https://raw.githubusercontent.com/jellyfin/jellyfin-ux/master/plugins/SVG/jellyfin-plugin-webhook.svg?sanitize=true"/>
-<br/>
-<br/>
-<a href="https://github.com/jellyfin/jellyfin-plugin-webhook/actions?query=workflow%3A%22Test+Build+Plugin%22">
-<img alt="GitHub Workflow Status" src="https://img.shields.io/github/actions/workflow/status/jellyfin/jellyfin-plugin-webhook/.github/workflows/test.yaml?branch=main">
-</a>
-<a href="https://github.com/jellyfin/jellyfin-plugin-webhook">
-<img alt="GPLv3 License" src="https://img.shields.io/github/license/jellyfin/jellyfin-plugin-webhook.svg"/>
-</a>
-<a href="https://github.com/jellyfin/jellyfin-plugin-webhook/releases">
-<img alt="Current Release" src="https://img.shields.io/github/release/jellyfin/jellyfin-plugin-webhook.svg"/>
-</a>
-</p>
+<div align="center">
+    <h1>Webhook Enhanced</h1>
+    <p>Sends notifications to various platforms & services via webhooks.</p>
+</div>
 
 ## Debugging:
 #### My webhook isn't working!
-Change your `logging.json` file to output `debug` logs for `Jellyfin.Plugin.Webhook`. Make sure to add a comma to the end of `"System": "Warning"`
+Change your `logging.json` file to output `debug` logs for `Webhook_Enhanced`. Make sure to add a comma to the end of `"System": "Warning"`
 ```diff
 {
     "Serilog": {
@@ -27,7 +14,7 @@ Change your `logging.json` file to output `debug` logs for `Jellyfin.Plugin.Webh
             "Override": {
                 "Microsoft": "Warning",
                 "System": "Warning",
-+               "Jellyfin.Plugin.Webhook": "Debug"
++               "Webhook_Enhanced": "Debug"
             }
         }
 
@@ -37,7 +24,7 @@ Change your `logging.json` file to output `debug` logs for `Jellyfin.Plugin.Webh
 ## Documentation:
 Use [Handlebars](https://handlebarsjs.com/guide/) templating engine to format notifications however you wish.
 
-See [Templates](Jellyfin.Plugin.Webhook/Templates) for sample templates.
+See [Templates](Webhook_Enhanced/Templates) for sample templates.
 
 #### Helpers:
 
@@ -64,7 +51,7 @@ See [Templates](Jellyfin.Plugin.Webhook/Templates) for sample templates.
     - ServerUrl
         - Server url
     - NotificationType
-        - The [NotificationType](Jellyfin.Plugin.Webhook/Destinations/NotificationType.cs)
+        - The [NotificationType](Webhook_Enhanced/Destinations/NotificationType.cs)
 
 - Every Notifier: User
     - NotificationUsername

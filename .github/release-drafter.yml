@@ -1,9 +1,6 @@
-_extends: jellyfin-meta-plugins
+_extends: Jellyfin-PluginMeta
 
 template: |
-  <!-- Optional: add a release summary here -->
-  [Plugin build can be downloaded here](https://repo.jellyfin.org/releases/plugin/webhook/webhook_$NEXT_MAJOR_VERSION.0.0.0.zip).
-
   ## :sparkles: What's New
 
   $CHANGES

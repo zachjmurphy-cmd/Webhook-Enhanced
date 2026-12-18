@@ -1,4 +1,4 @@
-name: '🏷️ Sync labels'
+name: 'Sync labels'
 
 on:
   schedule:
@@ -7,6 +7,4 @@ on:
 
 jobs:
   call:
-    uses: jellyfin/jellyfin-meta-plugins/.github/workflows/sync-labels.yaml@master
-    secrets:
-      token: ${{ secrets.GITHUB_TOKEN }}
+    uses: zachjmurphy-cmd/Jellyfin-PluginMeta/.github/workflows/sync-labels.yaml@main
