@@ -19,5 +19,6 @@ artifacts:
   - "MQTTnet.dll"
   - "MQTTnet.Extensions.ManagedClient.dll"
 changelog: |-
+  - feat: add new webhook templates for item notifications and playback events
   - Implemented new webhook notification system with support for multiple platforms and services.
   - Add Live TV (IPTV) playback notifications (EnableLiveTv, IsLiveTv template flag)
