@@ -20,7 +20,11 @@ public class FluxerClient : BaseClient, IWebhookClient<FluxerOption>
     /// <summary>
     /// Initializes a new instance of the <see cref="FluxerClient"/> class.
     /// </summary>
-    public FluxerClient(ILogger<FluxerClient> logger, IHttpClientFactory httpClientFactory)
+    /// <param name="logger">The logger used to record Fluxer webhook activity.</param>
+    /// <param name="httpClientFactory">The HTTP client factory used to create HTTP clients.</param>
+    public FluxerClient(
+        ILogger<FluxerClient> logger,
+        IHttpClientFactory httpClientFactory)
     {
         _logger = logger;
         _httpClientFactory = httpClientFactory;
